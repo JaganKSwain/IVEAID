@@ -1,0 +1,39 @@
+{
+    "metadata": {
+        "report_generated_at": "2025-09-07T09:26:57.848622",
+        "video_source": "unknown"
+    },
+    "analysis_summary": {
+        "environment_type": "Home",
+        "analysis": {
+            "Furniture": {
+                "sofa": {
+                    "count": 2,
+                    "avg_confidence": 0.83
+                },
+                "bed": {
+                    "count": 1,
+                    "avg_confidence": 0.75
+                },
+                "chair": {
+                    "count": 1,
+                    "avg_confidence": 0.85
+                },
+                "table": {
+                    "count": 2,
+                    "avg_confidence": 0.8
+                }
+            },
+            "Appliances": {
+                "tv": {
+                    "count": 3,
+                    "avg_confidence": 0.82
+                },
+                "refrigerator": {
+                    "count": 1,
+                    "avg_confidence": 0.91
+                }
+            }
+        }
+    }
+}

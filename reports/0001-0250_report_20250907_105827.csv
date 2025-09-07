@@ -1,0 +1,9 @@
+Environment,Home
+
+Category,Item,Count,Average Confidence
+Furniture,sofa,2,0.84
+Furniture,bed,1,0.71
+Furniture,chair,2,0.81
+Furniture,table,2,0.8
+Appliances,tv,1,0.83
+Appliances,refrigerator,2,0.8
